@@ -1,6 +1,6 @@
 # Project Wiki Home
 
-Welcome to the **CineSwipe** wiki! This page provides essential information about how to manage the project, including guidelines for branching, code reviews, and collaboration.
+Welcome to the wiki! This page provides essential information about how to manage the project, including guidelines for branching, code reviews, and collaboration.
 
 ## Table of Contents
 1. [Project Overview](#project-overview)
